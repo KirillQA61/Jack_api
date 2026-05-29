@@ -1,0 +1,13 @@
+{
+    "requestStatus": "success",
+    "errors": [
+        "auth.wrong"
+    ],
+    "traceId": "4793be1cc8e0d019df22ac8d3280912b",
+    "token": null,
+    "phoneConfirmed": false,
+    "wallet": null,
+    "mobile": null,
+    "socialRegData": null,
+    "emailConfirm": false
+}
